@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "fr.pluginscanner.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ClientPacketListenerAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

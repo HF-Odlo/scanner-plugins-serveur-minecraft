@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "pluginscanner",
+	"version": "${version}",
+	"name": "Plugin Scanner",
+	"description": "Affiche les plugins visibles d'un serveur avec /plugins-scan.",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"fr.pluginscanner.client.PluginScannerClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "pluginscanner.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
